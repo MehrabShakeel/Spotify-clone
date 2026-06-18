@@ -1,0 +1,655 @@
+*{
+  margin: 0px;
+  padding: 0px;
+}
+
+body
+{
+    background-color:black; 
+    color:  white;
+} 
+.left-box{
+    width: 20vw;
+    padding:7px;
+}
+.border{
+     border: 4px solid rgb(22, 21, 21);
+     border-radius: 12px;
+}
+.right-box{
+    width: 80vw;
+    height: 50px;
+}
+.flex {
+    display: flex;
+}
+.justify-content{
+    justify-content: center;
+}
+ .align-item{
+    align-items: center;
+    gap:15px ;
+ }
+ .right-box,.left-box
+ {
+  background-color:black;
+    margin: 5px;
+   
+ }
+
+  .menu {
+  list-style: none;         /* removes default bullets */
+  padding: 0;
+  margin: 0;
+}
+
+.menu li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  color: white;
+  font-size: 16px;
+}
+
+.logo {
+  width: 20px;
+  height: 20px;
+  filter: invert(1);
+}
+
+.arrow {
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  filter: invert(1);
+  transition: transform 0.2s ease;
+}
+
+.arrow-left {
+  width: 40px;
+  height: 40px;
+}
+
+.arrow-right {
+  width: 40px;
+  height: 40px;
+}
+
+/* Optional Hover Effect */
+.arrow:hover {
+  transform: scale(1.2);
+}
+.button_container {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center; 
+  padding: 2px;
+  gap: 8px;
+  background-color: rgb(37, 36, 36);
+}
+.arrows {
+  display: flex;
+  gap: 10px; /* Add gap between arrows */
+}
+.bt2{
+    height: 35px;
+    margin-right: 2px;
+width:80px ;
+    padding: 4px;
+    border:2px solid black;
+    border-radius: 60px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight:bolder;
+    cursor: pointer;
+}
+.bt2:hover{
+  width:90px;
+  padding:10px 14px;
+}
+.bt1{
+    background-color: black;
+    color: rgb(85, 79, 79);
+    padding-top: 6px;
+    height: 35px;
+    width: 80px;
+    cursor: pointer;font-weight: bolder;
+ border: none;
+  transition: all 0.3s ease;
+}
+
+.bt1:hover {
+  color: white;
+  transform: scale(1.05); /* slight zoom effect */
+}
+
+  
+
+.music-icon {
+  width: 30px;
+  height: 30px;
+  filter: invert(1);
+}
+
+.info {
+  display: flex;
+  flex-direction:column;
+  justify-content: center;
+  flex: 1; /* Push playnow to the right */
+}
+
+.song-name {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.song-artist {
+  font-size: 13px;
+  color: #ccc;
+}
+
+.playnow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.playnow span {
+  font-size: 13px;
+  color: white;
+}
+
+.playnow img {
+  width: 20px;
+  height: 20px;
+  filter: invert(1);
+} 
+
+.footer {
+  background-color: #000;
+  color: #b3b3b3;
+  padding: 20px;
+  font-size: 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  border-top: 1px solid #333;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-links a {
+  color: #b3b3b3;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+  color: white;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.footer-bottom a{
+  color: #fff;
+}
+.lang-btn {
+  padding: 6px 12px;
+  border: 1px solid #b3b3b3;
+  background-color: transparent;
+  color: #fff;
+  border-radius: 9999px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.lang-btn:hover {
+  background-color: #1a1a1a;
+}
+
+.right-box {
+  display: flex;
+  flex-direction: column;  /* Stack children vertically */
+  align-items: flex-start; /* Align items to the left (optional) */
+  padding: 10px;
+  background-color: rgb(34, 34, 34);
+   gap:10px;           /* Space between elements */
+}
+.top-content {
+  display:flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+.auth-buttons{
+ gap:10px;
+ margin-left:auto;
+}
+.top-content {
+  padding: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Keep this footer styling */
+.spotify-footer {
+  background-color: #000;
+  padding: 20px;
+  font-size: 14px;
+  color: #b3b3b3;
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.footer-section h4 {
+  color: white;
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-section li {
+  margin-bottom: 6px;
+}
+
+.footer-section a {
+  text-decoration: none;
+  color: #b3b3b3;
+}
+
+.footer-section a:hover {
+  text-decoration: underline;
+  color: white;
+}
+
+.copyright {
+  margin-top: 20px;
+  font-size: 13px;
+  text-align: center;
+  color: #737373;
+}
+.right-footer {
+  width: 8vw;
+  margin-left: auto;         /* Aligns the footer on the right */
+  background-color: black;
+  padding: 20px;
+  border: 4px solid rgb(32, 29, 29);
+}
+
+/* Rest of the footer styling stays the same */
+.spotify-playlists{
+padding: 16px;
+}
+.card-container{
+  display: flex;
+  gap:20px;
+  flex-wrap: wrap;
+  padding: 20px;
+  justify-content: flex-start;
+}
+.card{
+  
+  margin-top: 3px;
+width: 200px;
+padding:10px;
+border-radius: 5px;
+background-color: #252525;
+position: relative;
+text-align: center;
+  transition: all 0.3ss;
+
+}
+
+.card>*{
+  padding-top: 3px;
+}
+
+.card img{
+  width:100%;
+  object-fit: contain;
+}
+
+
+.playbutton {
+  position: absolute;
+  top: 180px; /* initially hidden below the image */
+  right: 10px;
+  width: 40px;
+  height: 40px;
+  background-color: #1DB954;
+  border: 2px solid #1DB954;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  opacity: 0;
+  transition: top 0.3s ease, opacity 0.3s ease;
+} 
+
+.card:hover .playbutton {
+  
+   
+  top: 130px;
+  opacity: 1;
+}
+
+.playbutton img {
+  width: 60%;
+  height: 60%;
+  filter: invert(0);
+}
+
+.playbar {
+  position: fixed; 
+  bottom: 0;
+  right: 2px; /* Matches sidebar width */
+  width: calc(100% - 300px); /* Adjust width accordingly */
+  background-color: rgb(185, 137, 160);
+  
+  display: flex;
+  justify-content:space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 12px;
+  filter: invert(1);
+  z-index: 999; /* Ensure it stays above other elements */
+  flex-wrap: wrap;
+  box-sizing: border-box;
+}
+.playbar img{
+  cursor: pointer;
+}
+.seekbar{
+  height: 4px;
+  width: 98%;
+  border: 2px solid purple;
+  border-radius: 10px;
+  background-color: gray;
+  position:absolute;
+  bottom: 10px;
+  cursor: pointer;
+
+}
+.circle{
+  width: 13px;
+  height: 13px;
+  border-radius: 13px;
+  background-color: white;
+  position:relative;
+  bottom: 7px;
+  transition: left 0.1s;
+}
+
+.left-side {
+  width: 300px; /*ixed width  */
+  background-color: #000;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  position: fixed;         
+  left: 0;
+  top: 0;
+  border-right: 2px solid #222;
+  overflow-y: auto;
+}
+
+.left-box, .left-box-down {
+  padding: 10px;
+ 
+}
+.right-box {
+  margin-left: 300px;
+  width: calc(100% - 300px); 
+ height: 70px;
+}
+ 
+
+.songsList ul li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  margin: 8px 0;
+  background-color: #1a1a1a;
+  border-radius: 6px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+
+.info {
+  flex-grow: 1;
+  overflow: hidden;
+}
+
+.song-name, .song-artist {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.left-box {
+  position: sticky;
+  top: 0;
+  background-color: #000;
+  z-index: 10;
+}
+.left-box-down {
+  flex: 1;
+  overflow-y: auto;
+}
+* {
+  box-sizing: border-box;
+}
+.hamburger{
+  filter:invert(1);
+  display: none;
+}
+.left-side {
+  left: 0;          /* show on large screens */
+  transition: left 0.3s ease;
+}
+
+.close{
+  display: none;
+}
+/* Sidebar Hidden by Default on Mobile */
+@media (max-width: 612px) {
+  .left-side {
+    position: absolute;
+    left: -100%;
+    top: 0;
+    height: 100vh;
+    width: 100%;
+    z-index: 999;
+    background-color: #000;
+    transition: left 0.3s ease;
+  }
+  .left-box{
+    width: 80%;
+  }
+  .right-box {
+    width: 100vw;
+    margin-left: 0;
+  }
+
+  .playbar {
+    width: 100vw;
+  }
+
+  .hamburger {
+    display: block;
+    filter: invert(0.5);
+    width: 30px;
+    cursor: pointer;
+  }
+
+  .close {
+    top:10px;
+    right: 4px;
+    display: block;
+  }
+  .card{
+    width: 80vw;
+  }
+}
+
+
+
+.hamburger:hover {
+ 
+  cursor: pointer;
+  transform: scale(1.1);
+  
+}
+.close {
+  position: absolute;
+  
+  top: 10px;
+  right: 10px;
+}    
+.volumebuttoninfo{
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap:100px;
+  margin-left: auto;
+}
+/* .volume >img{
+ right: 0;
+} */
+.volume input[type="range"] {
+  width: 80px;
+}
+.btninfo {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+
+.card:hover {
+  transform: scale(1.05);
+  background-color: #282828;
+}
+
+
+
+.spotify-footer {
+  background-color: #121212;
+  color: #b3b3b3;
+  padding: 40px 60px;
+  margin-top: 40px;
+  font-size: 16px; /* Corrected from 1px */
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.footer-section h4 {
+  color: white;
+  margin-bottom: 15px;
+  font-size: 25px;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 12px;
+  font-size: 23px;
+}
+
+.footer-section ul li a {
+  color: #b3b3b3;
+  text-decoration: none;
+  transition: color 0.3s;
+  font-size: 23px;
+}
+
+.footer-section ul li a:hover {
+  color: white;
+}
+
+.copyright {
+  border-top: 1px solid #282828;
+  padding-top: 20px;
+  margin-top: 20px;
+  text-align: center;
+  font-size: 20px;
+}
+
+@media (max-width: 1024px) {
+  .card {
+    width: 45vw;
+  }
+  .card-container {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .card {
+    width: 80vw;
+  }
+  .card-container {
+    justify-content: center;
+    gap: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .card {
+    width: 90vw;
+    padding: 10px;
+  }
+
+  .card img {
+    height: auto;
+  }
+
+  .card-container {
+    padding: 10px;
+    gap: 12px;
+    justify-content: center;
+  }
+
+  .playbutton {
+    top: 100px; /* move button up a bit for smaller cards */
+    right: 10px;
+    width: 35px;
+    height: 35px;
+  }
+
+  .playbutton img {
+    width: 50%;
+    height: 50%;
+  }
+}

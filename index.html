@@ -1,0 +1,274 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spotify Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container flex justify-content align-items">
+
+    <!-- Left Sidebar -->
+    <div class="left-side">
+      <div class="left-box border">
+        <ul class="menu">
+          <li>
+            <img src="logo.svg" alt="Spotify Logo" class="logo" width="150" />
+            <span>Spotify</span>
+            <img class="close" src="crossicon.svg" alt="crossicon"
+              style="filter: invert(1); width: 30px; cursor: pointer;" />
+          </li>
+          <li><img src="homelogo.png" alt="Home" class="logo" /><span>Home</span></li>
+          <li><img src="searchimg.png" alt="Search" class="logo" /><span>Search</span></li>
+        </ul>
+      </div>
+
+      <div class="left-box-down border">
+        <h2>Your Library</h2>
+        <div class="songsList">
+          <ul>
+            <li>
+              <img src="music.svg" alt="Music logo" class="music-icon" />
+              <div class="info">
+                <ul></ul>
+              </div>
+              <div class="playnow">
+                <span>Play Now</span>
+                <img src="play-button.png" width="30" height="30" alt="Play Button" />
+              </div>
+            </li>
+          </ul>
+        </div>
+        <footer class="footer">
+          <div class="footer-links">
+            <a href="#">Legal</a>
+            <a href="#">Safety & Privacy Center</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Cookies</a>
+            <a href="#">About Ads</a>
+            <a href="#">Accessibility</a>
+          </div>
+          <div class="footer-bottom">
+            <a href="#">Cookies</a>
+            <button class="lang-btn">🌐 English</button>
+          </div>
+        </footer>
+      </div>
+    </div>
+
+    <!-- Right Box -->
+    <div class="right-box border">
+      <!-- Top Bar -->
+      <div class="top-content">
+        <div class="hamburger">
+          <img src="hamburger.svg" alt="hamburger" width="35px" style="filter: invert(1); cursor: pointer;" />
+        </div>
+        <div class="arrows">
+          <img class="arrow arrow-left" src="left-arrow-svgrepo-com.svg" alt="Left Arrow" />
+          <img class="arrow arrow-right" src="arrow.png" alt="Right Arrow" />
+        </div>
+        <div class="auth-buttons">
+          <button class="bt1">Sign Up</button>
+          <button class="bt2">Log In</button>
+        </div>
+      </div>
+
+      <!-- Playlists -->
+      <div class="spotify-playlists">
+        <h1>Spotify Playlists</h1>
+
+        <div class="card-container">
+          <div class="card" data-album="Happy Hits">
+            <div class="playbutton">
+              <img src="play-button.png" width="50" height="50">
+            </div>
+            <img src="spocard1.jpg" alt="Happy Hits">
+            <h2>Happy Hits</h2>
+            <p>Feel the rhythm of joy with tracks that make your heart dance.</p>
+          </div>
+
+          <div class="card" data-album="Chill Vibes">
+            <div class="playbutton">
+              <img src="play-button.png" width="50" height="50">
+            </div>
+            <img src="spocard1.jpg" alt="Chill Vibes">
+            <h2>Chill Vibes</h2>
+            <p>Relax and unwind with mellow beats and soft melodies.</p>
+          </div>
+
+          <div class="card" data-album="Mood Boosters">
+            <div class="playbutton">
+              <img src="play-button.png" width="50" height="50">
+            </div>
+            <img src="download.jpg" alt="Mood Boosters">
+            <h2>Mood Boosters</h2>
+            <p>Uplifting songs to refresh your soul and reset your vibe.</p>
+          </div>
+
+          <div class="card" data-album="Workout Mix">
+            <div class="playbutton">
+              <img src="play-button.png" width="50" height="50">
+            </div>
+            <img src="download 2.jpg" alt="Workout Mix">
+            <h2>Beast Mode</h2>
+            <p>High-intensity tracks to power your workouts and push your limits.</p>
+          </div>
+
+          <div class="card" data-album="Top Charts">
+            <div class="playbutton">
+              <img src="play-button.png" width="50" height="50">
+            </div>
+            <img src="bestsong.png" alt="Top Charts">
+            <h2>Top Charts</h2>
+            <p>Trending hits taking over the world — updated every week!</p>
+          </div>
+
+          <div class="card" data-album="Retro Gold">
+            <div class="playbutton">
+              <img src="play-button.png" width="50" height="50">
+            </div>
+            <img src="download4.jpg" alt="Retro Gold">
+            <h2>Retro Gold</h2>
+            <p>Classics that never get old. Relive the golden era of music.</p>
+          </div>
+
+          <div class="card" data-album="Fresh Finds">
+            <div class="playbutton">
+              <img src="play-button.png" width="50" height="50">
+            </div>
+            <img src="download3.jpg" alt="Fresh Finds">
+            <h2>Fresh Finds</h2>
+            <p>Discover new artists and hidden gems just waiting to be heard.</p>
+          </div>
+
+          <div class="card" data-album="Midnight Chill">
+            <div class="playbutton">
+              <img src="play-button.png" width="50" height="50">
+            </div>
+            <img src="download (1).jpg" alt="Midnight Chill">
+            <h2>Midnight Chill</h2>
+            <p>Slow, dreamy tracks for late-night relaxation and thoughts.</p>
+          </div>
+
+          <div class="card" data-album="Stylish Beats">
+            <div class="playbutton">
+              <img src="play-button.png" width="50" height="50">
+            </div>
+            <img src="stylish.png" alt="Stylish Beats">
+            <h2>Stylish Beats</h2>
+            <p>Groovy and bold tunes for your confident, stylish moments.</p>
+          </div>
+
+          <div class="card" data-album="Lo-Fi Zone">
+            <div class="playbutton">
+              <img src="play-button.png" width="50" height="50">
+            </div>
+            <img src="stylish1.png" alt="Lo-Fi Zone">
+            <h2>Lo-Fi Zone</h2>
+            <p>Chill lo-fi beats perfect for studying, focusing, or dreaming.</p>
+          </div>
+
+          <div class="card" data-album="Night Drive">
+            <div class="playbutton">
+              <img src="play-button.png" width="50" height="50">
+            </div>
+            <img src="nightclub.png" alt="Night Drive">
+            <h2>Night Drive</h2>
+            <p>The ultimate soundtrack for your midnight drives and quiet roads.</p>
+          </div>
+
+          <div class="card" data-album="Party Zone">
+            <div class="playbutton">
+              <img src="play-button.png" width="50" height="50">
+            </div>
+            <img src="download 2.jpg" alt="Party Zone">
+            <h2>Party Zone</h2>
+            <p>Get the party started with these energetic and fiery bangers!</p>
+          </div>
+
+
+        </div>
+        <!-- Footer START -->
+        <footer class="spotify-footer">
+          <div class="footer-content">
+
+            <div class="footer-section">
+              <h4>Company</h4>
+              <ul>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Jobs</a></li>
+                <li><a href="#">For the Record</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-section">
+              <h4>Communities</h4>
+              <ul>
+                <li><a href="#">For Artists</a></li>
+                <li><a href="#">Developers</a></li>
+                <li><a href="#">Advertising</a></li>
+                <li><a href="#">Investors</a></li>
+                <li><a href="#">Vendors</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-section">
+              <h4>Useful links</h4>
+              <ul>
+                <li><a href="#">Support</a></li>
+                <li><a href="#">Free Mobile App</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-section">
+              <h4>Spotify Plans</h4>
+              <ul>
+                <li><a href="#">Premium Individual</a></li>
+                <li><a href="#">Premium Duo</a></li>
+                <li><a href="#">Premium Family</a></li>
+                <li><a href="#">Premium Student</a></li>
+                <li><a href="#">Spotify Free</a></li>
+              </ul>
+            </div>
+
+          </div>
+
+          <p class="copyright">© 2025 Spotify AB</p>
+        </footer>
+        <!-- Footer END -->
+
+      </div>
+
+      <!-- ✅ Fixed Playbar -->
+      <div class="playbar">
+        <div class="seekbar">
+          <div class="circle"></div>
+        </div>
+
+        <div class="songinfo"></div>
+
+        <div class="btninfo">
+          <img class="previous" src="prev-btn.svg" alt="Previous Button">
+          <img id="play" src="play-btn.svg" alt="Play Button">
+          <img class="next" src="next-btn.svg" alt="Next Button">
+        </div>
+
+        <div class="volumebuttoninfo">
+          <div class="songtime"></div>
+          <div class="volume">
+            <img src="volumeicon.png" width="30" alt="Volume Icon" style="filter: invert(1); cursor: pointer;" />
+            <input type="range" name="volume" id="volumebutton" style="cursor: pointer;" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
